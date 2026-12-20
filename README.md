@@ -75,4 +75,4 @@ Credentials follow the same split: `.env` on the host, keychain on the Mac, same
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
